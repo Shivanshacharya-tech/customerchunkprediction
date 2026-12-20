@@ -1,0 +1,4 @@
+,negative_avg_time_spent,negative_points_in_wallet,negative_avg_frequency_login_days
+negative_avg_time_spent,1.0,0.012052709824005154,0.013604767057166966
+negative_points_in_wallet,0.012052709824005154,1.0,0.00494029499083099
+negative_avg_frequency_login_days,0.013604767057166966,0.00494029499083099,1.0

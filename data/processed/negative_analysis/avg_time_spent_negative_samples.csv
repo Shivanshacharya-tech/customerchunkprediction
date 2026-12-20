@@ -1,0 +1,21 @@
+avg_time_spent,age,membership_category,days_since_last_login,avg_transaction_value,churn_risk_score
+-936.7448179,61,Silver Membership,17.0,29156.1,1
+-930.2078443,22,No Membership,4.0,8415.63,1
+-615.344319,28,Gold Membership,9.0,13131.05,0
+-687.629574,54,Silver Membership,20.0,42060.89,1
+-494.0838771,51,Platinum Membership,3.0,40667.27,0
+-771.4156089,43,Silver Membership,20.0,16186.76,1
+-900.2103186,23,Basic Membership,11.0,14865.87,1
+-408.2693519,64,Basic Membership,9.0,36532.11,1
+-604.024795,22,Silver Membership,12.0,47001.28,0
+-739.6765749,15,Basic Membership,19.0,1808.39,1
+-431.0821631,50,Platinum Membership,4.0,9508.56,0
+-849.3020119,56,Premium Membership,13.0,2042.49,0
+-84.51128758,28,Basic Membership,5.0,14084.16,0
+-503.7872902,20,No Membership,3.0,30354.78,1
+-890.5594822,29,Premium Membership,20.0,11768.31,0
+-1635.880133,50,Basic Membership,14.0,43790.13,1
+-1116.963235,17,Basic Membership,22.0,2327.58,1
+-270.4109484,12,Platinum Membership,18.0,46799.94,0
+-1053.742717,59,No Membership,15.0,6188.4,1
+-821.9357536,55,No Membership,13.0,18994.77,1

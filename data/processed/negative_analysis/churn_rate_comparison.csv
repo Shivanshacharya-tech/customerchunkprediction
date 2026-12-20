@@ -1,0 +1,7 @@
+feature,group,count,churn_mean
+avg_time_spent,non_negative,35273.0,0.5400447934680918
+avg_time_spent,negative,1719.0,0.5602094240837696
+points_in_wallet,non_negative,36856.0,0.540454742782722
+points_in_wallet,negative,136.0,0.6838235294117647
+avg_frequency_login_days,non_negative,36309.0,0.5411605937921727
+avg_frequency_login_days,negative,683.0,0.5314787701317716

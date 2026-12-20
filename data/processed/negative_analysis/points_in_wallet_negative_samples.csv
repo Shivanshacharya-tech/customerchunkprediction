@@ -1,0 +1,21 @@
+points_in_wallet,age,membership_category,days_since_last_login,avg_transaction_value,churn_risk_score
+-549.3574977,28,Basic Membership,4.0,20883.28,1
+-44.59763258,59,No Membership,,12556.28,1
+-38.08431401,42,Gold Membership,8.0,39667.91,0
+-288.2473331,38,Basic Membership,6.0,29048.04,1
+-301.9987805,40,Premium Membership,,87823.92,0
+-184.5195954,62,Platinum Membership,9.0,3244.53,0
+-243.0166916,44,Premium Membership,13.0,37880.16,0
+-132.4239456,38,Premium Membership,19.0,45000.76,0
+-103.8979765,44,Silver Membership,22.0,16189.46,0
+-8.46822823,27,Basic Membership,3.0,8782.81,1
+-67.90620527,61,No Membership,9.0,21019.12,1
+-347.8512896,61,No Membership,10.0,45276.05,1
+-56.44005558,42,No Membership,19.0,1880.61,1
+-127.133692,17,Silver Membership,8.0,45500.28,0
+-56.22264429,49,No Membership,13.0,43265.72,0
+-73.45419246,26,Gold Membership,22.0,48906.02,0
+-14.27114955,63,No Membership,7.0,35842.04,1
+-96.61325894,33,Premium Membership,9.0,52180.83,0
+-394.7336501,61,Basic Membership,12.0,17013.17,1
+-1.403372169,46,No Membership,10.0,26520.09,1
