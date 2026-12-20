@@ -324,7 +324,7 @@ Follow these steps to run ChurnIQ locally.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Shivanshacharya-tech/customerchunkprediction
 ```
 
 ### Step 2: Navigate to the Project
@@ -447,30 +447,7 @@ Possible improvements include:
 - Deployment on Google Cloud Run or AWS.
 - Automated CI/CD pipeline.
 
----
-
-## 🎓 Academic Project Information
-
-**Project Title:** Customer Churn Prediction System (ChurnIQ)
-
-**Student Name:** Shivansh Acharya
-
-**Enrollment Number:** 0108AI241060
-
-**Scholar Number:** CSAI35060
-
-**Branch:** Artificial Intelligence and Data Science (AIADS)
-
-**Year:** Third Year
-
-**College:** Samrat Ashok Technological Institute, Vidisha
-
-**Subject:** Cloud Computing Lab
-
-**Faculty:** Vaibhav Sir
-
----
-
+-
 ## 👨‍💻 Developed By
 
 **Shivansh Acharya**
@@ -481,7 +458,7 @@ Samrat Ashok Technological Institute, Vidisha
 
 ### Connect
 
-- GitHub: Add your GitHub profile URL here.
+- GitHub: https://github.com/Shivanshacharya-tech
 - Live Application: https://shivanshcustomerchunkprediction.streamlit.app/
 
 ---
